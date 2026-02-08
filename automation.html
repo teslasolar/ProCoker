@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Farm Automation - PROCOKER</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-pro">PRO</span><span class="logo-coker">COKER</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#phases">Phases</a></li>
+        <li><a href="plan.html">The Plan</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="auto-hero">
+    <div class="container">
+      <span class="section-tag" style="color: var(--weld-glow);">ISA-95 Meets Agriculture</span>
+      <h1>Smart Farm Automation</h1>
+      <p style="color: var(--cream); opacity: 0.85; margin-top: 0.5rem; font-size: 1.1rem; max-width: 600px; margin-left: auto; margin-right: auto;">Industrial-grade control systems adapted for agricultural production. Designed before the first seed goes in the ground.</p>
+    </div>
+  </div>
+
+  <!-- Architecture Overview -->
+  <section class="section" id="architecture">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Architecture</span>
+        <h2>ISA-95 Farm Hierarchy</h2>
+        <p class="section-desc">The same framework that runs billion-dollar factories, scaled for a self-sustaining farm.</p>
+      </div>
+
+      <div class="isa-hierarchy">
+        <div class="isa-level isa-l4">
+          <h4>Level 4 &mdash; Business</h4>
+          <p>Farm-wide planning, financials, and market decisions.</p>
+          <ul>
+            <li>Crop yield forecasting</li>
+            <li>Cost/revenue tracking</li>
+            <li>Market price monitoring</li>
+            <li>Seasonal planning calendar</li>
+          </ul>
+        </div>
+
+        <div class="isa-level isa-l3">
+          <h4>Level 3 &mdash; Operations</h4>
+          <p>Day-to-day farm management and execution.</p>
+          <ul>
+            <li>Planting/harvest scheduling</li>
+            <li>Inventory (seeds, feed, fuel)</li>
+            <li>Quality tracking per crop/batch</li>
+            <li>Work order management</li>
+          </ul>
+        </div>
+
+        <div class="isa-level isa-l2">
+          <h4>Level 2 &mdash; Supervisory Control</h4>
+          <p>Automated decision-making and system monitoring.</p>
+          <ul>
+            <li>Irrigation control logic</li>
+            <li>Climate response (shade, venting)</li>
+            <li>Solar/battery management</li>
+            <li>Alarm management (ISA-18.2)</li>
+          </ul>
+        </div>
+
+        <div class="isa-level isa-l1">
+          <h4>Level 1 &mdash; Sensing &amp; Actuation</h4>
+          <p>Physical sensors and actuators in the field.</p>
+          <ul>
+            <li>Soil moisture / temp probes</li>
+            <li>Weather station (wind, rain, UV)</li>
+            <li>Water flow meters</li>
+            <li>Solenoid valves, pumps</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Systems Breakdown -->
+  <section class="section" style="background: var(--white);" id="systems">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Systems</span>
+        <h2>Core Automation Systems</h2>
+        <p class="section-desc">Each system designed as a modular unit. Build one, prove it, add the next.</p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+
+        <div class="system-card">
+          <h4>Irrigation Control System</h4>
+          <p>Closed-loop irrigation based on soil moisture, weather forecast, and crop requirements. No water wasted. Every zone independently controlled.</p>
+          <div style="margin-top: 1rem;">
+            <span class="tech-tag">Soil Moisture Sensors</span>
+            <span class="tech-tag">Solenoid Valves</span>
+            <span class="tech-tag">PID Control</span>
+            <span class="tech-tag">Zone Mapping</span>
+            <span class="tech-tag">Weather API Integration</span>
+            <span class="tech-tag">Drip / Sprinkler Hybrid</span>
+          </div>
+          <div class="callout" style="margin-top: 1rem;">
+            <p><strong>Control logic:</strong> IF soil_moisture &lt; setpoint AND rain_forecast &lt; 2mm/24hr AND time_in_window THEN irrigate_zone(n) FOR calculated_duration. Log everything. Trend everything.</p>
+          </div>
+        </div>
+
+        <div class="system-card">
+          <h4>Solar Power &amp; Energy Management</h4>
+          <p>Off-grid solar array with battery storage. The farm's nervous system runs on sunlight. Monitor production, consumption, and battery state in real time.</p>
+          <div style="margin-top: 1rem;">
+            <span class="tech-tag">PV Panels</span>
+            <span class="tech-tag">MPPT Charge Controllers</span>
+            <span class="tech-tag">LiFePO4 Battery Bank</span>
+            <span class="tech-tag">Inverter Monitoring</span>
+            <span class="tech-tag">Load Shedding Logic</span>
+            <span class="tech-tag">kWh/Unit Tracking</span>
+          </div>
+        </div>
+
+        <div class="system-card">
+          <h4>Weather &amp; Climate Monitoring</h4>
+          <p>On-site weather station feeding data into every other system. Historical trends build the knowledge base for better decisions each season.</p>
+          <div style="margin-top: 1rem;">
+            <span class="tech-tag">Temp / Humidity</span>
+            <span class="tech-tag">Wind Speed / Direction</span>
+            <span class="tech-tag">Rainfall Gauge</span>
+            <span class="tech-tag">UV Index</span>
+            <span class="tech-tag">Barometric Pressure</span>
+            <span class="tech-tag">Data Logging</span>
+          </div>
+        </div>
+
+        <div class="system-card">
+          <h4>Soil Health Monitoring</h4>
+          <p>Continuous soil data across zones. pH, moisture, temperature, and eventually nutrient levels. The foundation for precision agriculture.</p>
+          <div style="margin-top: 1rem;">
+            <span class="tech-tag">Multi-depth Probes</span>
+            <span class="tech-tag">pH Sensors</span>
+            <span class="tech-tag">EC (Conductivity)</span>
+            <span class="tech-tag">Temperature</span>
+            <span class="tech-tag">Zone Mapping</span>
+            <span class="tech-tag">Trend Analysis</span>
+          </div>
+        </div>
+
+        <div class="system-card">
+          <h4>Water System Management</h4>
+          <p>Well pump control, storage tank levels, filtration system monitoring, and distribution pressure. Water is life &mdash; treat the system accordingly.</p>
+          <div style="margin-top: 1rem;">
+            <span class="tech-tag">Tank Level Sensors</span>
+            <span class="tech-tag">Pump Run/Stop Control</span>
+            <span class="tech-tag">Pressure Monitoring</span>
+            <span class="tech-tag">Flow Totalization</span>
+            <span class="tech-tag">Filter dP Monitoring</span>
+            <span class="tech-tag">Leak Detection</span>
+          </div>
+        </div>
+
+        <div class="system-card">
+          <h4>Farm Dashboard (HMI)</h4>
+          <p>ISA-101 compliant visualization. Not a pretty dashboard &mdash; an effective one. Situational awareness first, aesthetics second. Gray backgrounds, meaningful colors, progressive detail.</p>
+          <div style="margin-top: 1rem;">
+            <span class="tech-tag">Web-Based HMI</span>
+            <span class="tech-tag">Real-time Data</span>
+            <span class="tech-tag">Alarm Summary</span>
+            <span class="tech-tag">Trend Displays</span>
+            <span class="tech-tag">Mobile Responsive</span>
+            <span class="tech-tag">Historical Reports</span>
+          </div>
+          <div class="info-box" style="margin-top: 1rem;">
+            <p><strong>Design principle:</strong> Follow ISA-101 layering. L1 overview shows whole farm status at a glance. Drill into areas, then units, then diagnostics. Color means something &mdash; gray is normal, green is running, red needs action.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Communication Stack -->
+  <section class="section" id="comms">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Communications</span>
+        <h2>Data Pipeline</h2>
+        <p class="section-desc">How data flows from the soil to the screen.</p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="detail-content">
+          <h3 style="margin-bottom: 1rem;">Protocol Stack</h3>
+
+          <div class="system-card">
+            <h4>Field Level: Modbus + GPIO</h4>
+            <p>Sensors and actuators communicate via Modbus RTU/TCP or direct GPIO to local controllers. Simple, proven, cheap. RS-485 runs long distances across the farm without issues.</p>
+            <div style="margin-top: 0.5rem;">
+              <span class="tech-tag">Modbus RTU (RS-485)</span>
+              <span class="tech-tag">Modbus TCP</span>
+              <span class="tech-tag">GPIO (local I/O)</span>
+              <span class="tech-tag">4-20mA Analog</span>
+            </div>
+          </div>
+
+          <div class="system-card">
+            <h4>Edge Level: MQTT + Sparkplug B</h4>
+            <p>Edge controllers (Raspberry Pi, ESP32 clusters) publish data via MQTT with Sparkplug B payload format. Birth/death certificates, metric definitions, store-and-forward on disconnect.</p>
+            <div style="margin-top: 0.5rem;">
+              <span class="tech-tag">MQTT v5</span>
+              <span class="tech-tag">Sparkplug B</span>
+              <span class="tech-tag">Eclipse Mosquitto</span>
+              <span class="tech-tag">Store &amp; Forward</span>
+            </div>
+          </div>
+
+          <div class="system-card">
+            <h4>Application Level: Time-Series DB + Web</h4>
+            <p>All data lands in a time-series database. Grafana or custom dashboards for visualization. REST API for integration. Everything queryable, everything trended.</p>
+            <div style="margin-top: 0.5rem;">
+              <span class="tech-tag">InfluxDB / TimescaleDB</span>
+              <span class="tech-tag">Grafana</span>
+              <span class="tech-tag">Node-RED</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPIs -->
+  <section class="section" style="background: var(--white);" id="kpis">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Metrics</span>
+        <h2>Farm KPIs</h2>
+        <p class="section-desc">What gets measured gets managed. Industrial metrics adapted for agriculture.</p>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Water Efficiency</span>
+          <span class="kpi-value">L/kg</span>
+          <span class="kpi-desc">Liters of water per kg of produce</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Energy Balance</span>
+          <span class="kpi-value">kWh</span>
+          <span class="kpi-desc">Generated vs consumed daily</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Yield / Area</span>
+          <span class="kpi-value">kg/m&sup2;</span>
+          <span class="kpi-desc">Crop output per unit area</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Soil Health Index</span>
+          <span class="kpi-value">0-100</span>
+          <span class="kpi-desc">Composite pH, moisture, EC score</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">System Uptime</span>
+          <span class="kpi-value">%</span>
+          <span class="kpi-desc">Automation system availability</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">First Pass Yield</span>
+          <span class="kpi-value">%</span>
+          <span class="kpi-desc">Harvest quality rate</span>
+        </div>
+      </div>
+
+      <div style="max-width: 800px; margin: 2rem auto 0;">
+        <div class="callout">
+          <p><strong>OEE for farming?</strong> Adapted from manufacturing: <strong>Availability</strong> (growing days vs downtime) x <strong>Performance</strong> (actual yield vs theoretical max) x <strong>Quality</strong> (sellable produce vs total harvest). Track it per crop, per zone, per season. Improve relentlessly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alarm Management -->
+  <section class="section" id="alarms">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ISA-18.2</span>
+        <h2>Alarm Strategy</h2>
+        <p class="section-desc">Every alarm is actionable. No nuisance alarms. No alarm floods.</p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="system-card">
+          <h4>Alarm Priority Matrix</h4>
+          <div style="overflow-x: auto; margin-top: 1rem;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+              <thead>
+                <tr style="border-bottom: 2px solid var(--cream);">
+                  <th style="padding: 8px; text-align: left; font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Priority</th>
+                  <th style="padding: 8px; text-align: left; font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Response</th>
+                  <th style="padding: 8px; text-align: left; font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted);">Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom: 1px solid var(--cream);">
+                  <td style="padding: 8px; color: #CC0000; font-weight: 600;">P1 &mdash; Emergency</td>
+                  <td style="padding: 8px;">Immediate</td>
+                  <td style="padding: 8px;">Water tank empty, pump cavitation</td>
+                </tr>
+                <tr style="border-bottom: 1px solid var(--cream);">
+                  <td style="padding: 8px; color: var(--weld-orange); font-weight: 600;">P2 &mdash; High</td>
+                  <td style="padding: 8px;">&lt;1 hour</td>
+                  <td style="padding: 8px;">Irrigation zone failure, battery low</td>
+                </tr>
+                <tr style="border-bottom: 1px solid var(--cream);">
+                  <td style="padding: 8px; color: #CCAA00; font-weight: 600;">P3 &mdash; Medium</td>
+                  <td style="padding: 8px;">Same day</td>
+                  <td style="padding: 8px;">Soil moisture deviation, sensor drift</td>
+                </tr>
+                <tr>
+                  <td style="padding: 8px; color: var(--arc-blue); font-weight: 600;">P4 &mdash; Low</td>
+                  <td style="padding: 8px;">Next check</td>
+                  <td style="padding: 8px;">Filter change due, data gap detected</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Target metrics:</strong> &lt;6 alarms per hour average. Zero alarm floods. Every alarm documented with consequence and required response. Annual rationalization review.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hardware -->
+  <section class="section" style="background: var(--white);" id="hardware">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hardware</span>
+        <h2>Recommended Stack</h2>
+        <p class="section-desc">Affordable, repairable, available in Brazil. No vendor lock-in.</p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+
+        <div class="system-card">
+          <h4>Edge Controllers</h4>
+          <ul class="phase-tasks" style="border-top: none; padding-top: 0;">
+            <li><strong>Raspberry Pi 4/5</strong> &mdash; MQTT broker, Node-RED, database host</li>
+            <li><strong>ESP32</strong> &mdash; Field sensor nodes, WiFi/BLE, ultra-low power</li>
+            <li><strong>Arduino Mega + Ethernet</strong> &mdash; Modbus RTU gateway, local I/O</li>
+          </ul>
+        </div>
+
+        <div class="system-card">
+          <h4>Sensors</h4>
+          <ul class="phase-tasks" style="border-top: none; padding-top: 0;">
+            <li><strong>Capacitive soil moisture</strong> &mdash; No corrosion, long life</li>
+            <li><strong>DS18B20</strong> &mdash; Waterproof temperature, 1-Wire bus</li>
+            <li><strong>BME280</strong> &mdash; Temp / humidity / barometric pressure</li>
+            <li><strong>Tipping bucket rain gauge</strong> &mdash; Mechanical reliability</li>
+            <li><strong>Ultrasonic level sensors</strong> &mdash; Tank water levels, non-contact</li>
+            <li><strong>Hall effect flow sensors</strong> &mdash; Pipe flow measurement</li>
+          </ul>
+        </div>
+
+        <div class="system-card">
+          <h4>Actuators</h4>
+          <ul class="phase-tasks" style="border-top: none; padding-top: 0;">
+            <li><strong>12V/24V solenoid valves</strong> &mdash; Irrigation zone control</li>
+            <li><strong>VFD (Variable Frequency Drive)</strong> &mdash; Pump speed control</li>
+            <li><strong>Relay modules</strong> &mdash; On/off control for pumps, fans, lights</li>
+          </ul>
+        </div>
+
+        <div class="system-card">
+          <h4>Power</h4>
+          <ul class="phase-tasks" style="border-top: none; padding-top: 0;">
+            <li><strong>Solar panels</strong> &mdash; Mono-crystalline, locally sourced</li>
+            <li><strong>MPPT charge controllers</strong> &mdash; Victron or equivalent</li>
+            <li><strong>LiFePO4 batteries</strong> &mdash; Long cycle life, safe chemistry</li>
+            <li><strong>Pure sine wave inverter</strong> &mdash; Clean power for electronics</li>
+          </ul>
+        </div>
+
+        <div class="system-card">
+          <h4>Networking</h4>
+          <ul class="phase-tasks" style="border-top: none; padding-top: 0;">
+            <li><strong>LoRa (SX1276)</strong> &mdash; Long range field sensor comms, low power</li>
+            <li><strong>WiFi mesh</strong> &mdash; Near-building coverage</li>
+            <li><strong>RS-485</strong> &mdash; Modbus backbone, noise immune, long runs</li>
+            <li><strong>4G/LTE modem</strong> &mdash; Remote access and alerts</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background: var(--charcoal); text-align: center;">
+    <div class="container">
+      <span class="section-tag" style="color: var(--weld-glow);">Phase 5</span>
+      <h2 style="font-family: var(--font-head); font-size: clamp(2rem, 4vw, 2.5rem); color: var(--white); text-transform: uppercase; letter-spacing: 2px; margin: 0.5rem 0 1rem;">Ready to Wire It Up</h2>
+      <p style="color: var(--cream); opacity: 0.85; max-width: 600px; margin: 0 auto 2rem; font-size: 1.05rem;">The automation gets designed now. When the land is bought and the first post goes in the ground, the sensor network goes in with it.</p>
+      <a href="plan.html" class="btn btn-primary">Back to The Plan</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-pro">PRO</span><span class="logo-coker">COKER</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="plan.html">The Plan</a>
+        <a href="automation.html">Automation</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 ProCoker Project. Built with grit and static HTML.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
